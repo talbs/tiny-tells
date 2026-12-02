@@ -15,8 +15,9 @@
     background: color-mix(in oklab, var(--paper) 86%, var(--fg));
   }
   .lede {
-    max-inline-size: 80ch;
+    max-inline-size: var(--measure);
     font-size: var(--wa-font-size-l);
+    line-height: 1.45;
     letter-spacing: -0.008em;
     color: var(--muted);
   }
@@ -99,9 +100,6 @@
   .builder-link::part(button):hover {
     background: color-mix(in oklab, var(--ink) 8%, transparent);
     color: var(--ink);
-  }
-  .steps {
-    margin-block-start: var(--wa-space-l);
   }
   .step > wa-divider {
     --spacing: 0;
@@ -278,6 +276,17 @@
   .color-code .doc-link,
   .play-actions .doc-link {
     margin-inline-end: calc(-1 * var(--wa-space-s));
+  }
+  @media (width < 860px) {
+    .color-code .doc-link {
+      align-self: start;
+    }
+    .play-actions {
+      justify-content: start;
+    }
+    :is(.color-code, .play-actions, .step-color) .doc-link {
+      margin-inline: calc(-1 * (var(--wa-form-control-padding-inline) + var(--wa-form-control-border-width))) 0;
+    }
   }
   .wild-screen {
     display: grid;
@@ -640,11 +649,12 @@
     justify-items: start;
   }
   .hero-version {
-    margin-block-end: 20px;
+    margin-block-end: var(--wa-space-l);
   }
   .hero-lede {
     margin-block: var(--wa-space-xl) var(--wa-space-3xl);
     font-size: var(--wa-font-size-2xl);
+    line-height: 1.3;
     letter-spacing: -0.014em;
     text-wrap: balance;
   }

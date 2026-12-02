@@ -85,6 +85,9 @@
   [slot='main-header'] {
     max-inline-size: var(--measure);
   }
+  [slot='main-header'] .wa-body-l {
+    line-height: 1.45;
+  }
   wa-page.is-docs::part(main-content),
   wa-page.is-docs::part(main-header) {
     max-inline-size: calc(46rem + 2 * var(--gutter));
@@ -136,9 +139,9 @@
     margin-inline: 0;
     padding-inline: var(--space-section) 0;
   }
-  /* Prose keeps a reading measure; code and examples run wide. 39.75rem is 65ch of the body font at 16px. It's rem because a registered ch length resolved at 0.5em per ch (520px) in Chromium and WebKit. */
+  /* Prose keeps a reading measure; code and examples run wide. 36.75rem is 60ch of the body font at 16px. It's rem because a registered ch length resolved at 0.5em per ch (520px) in Chromium and WebKit. */
   wa-page[view='desktop'].is-docs {
-    --docs-measure: 39.75rem;
+    --docs-measure: 36.75rem;
     & .wa-prose {
       max-inline-size: none;
     }
@@ -164,7 +167,10 @@
     inset-block-end: calc(var(--wa-space-xs) - 7px);
   }
   .wa-prose :is(p, li):not(.wa-not-prose *) {
-    max-inline-size: 68ch;
+    max-inline-size: var(--measure);
+  }
+  .wa-prose p:not(.wa-not-prose *):has(+ *) {
+    margin-block-end: var(--wa-space-m);
   }
   .wa-prose h2:not(.wa-not-prose *) {
     font-size: var(--wa-font-size-2xl);
@@ -173,9 +179,16 @@
     letter-spacing: -0.03em;
   }
   .wa-prose h3:not(.wa-not-prose *) {
+    margin-block-end: var(--wa-space-m);
     font-size: var(--wa-font-size-xl);
     font-weight: var(--wa-font-weight-bold);
-    letter-spacing: -0.012em;
+    letter-spacing: -0.02em;
+  }
+  .wa-prose :not(h2) + h3:not(.wa-not-prose *) {
+    margin-block-start: var(--wa-space-3xl);
+  }
+  .wa-prose h2 + h3:not(.wa-not-prose *) {
+    margin-block-start: var(--wa-space-l);
   }
   /* Padding matches each marker's width in mono (0.7em a character), so markers hang flush to the column edge. */
   .wa-prose ul:not(.wa-list-plain) {

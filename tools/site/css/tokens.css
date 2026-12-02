@@ -120,7 +120,7 @@
     --section-pad: var(--wa-space-3xl);
     --page-width: 80rem;
     --gutter: clamp(var(--wa-space-m), 4vw, var(--wa-space-2xl));
-    --measure: 65ch;
+    --measure: 60ch;
     --label-tracking: 0.08em;
     --bleed: calc(50% - 50vw);
   }
