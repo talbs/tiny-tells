@@ -15,7 +15,7 @@ Tiny Tells is one custom element, `<tiny-tell>`, that shows what an app is up to
 
 ## Positioning
 
-**Characters, not spinners.** Each tell is animated like a character off a model sheet: one shared 0.8s beat, anticipation, squash and stretch, and handoffs that spring from wherever the tell was instead of swapping icons. Small (about 14 KB min+gzip, no dependencies) and accessible are table stakes, not the headline.
+**Characters, not spinners.** Each tell is animated like a character off a model sheet: one shared 0.8s beat, anticipation, squash and stretch, and handoffs that spring from wherever the tell was instead of swapping icons. Small (about 15 KB min+gzip, no dependencies) and accessible are table stakes, not the headline.
 
 ## Operating Context
 
