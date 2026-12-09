@@ -12,7 +12,7 @@
 
 Give your app's status a face. Six tiny characters drop in anywhere a spinner would go, and no two of them move the same way. People can tell at a glance whether things are working, done, broken, or waiting on them.
 
-It's one custom element, `<tiny-tell>`, with no dependencies and about 14 KB min+gzip. It works in Chrome 111+, Firefox 113+, and Safari 16.4+.
+It's one custom element, `<tiny-tell>`, with no dependencies and about 15 KB min+gzip. It works in Chrome 111+, Firefox 113+, and Safari 16.4+.
 
 **[See them live, and read the docs →](https://tinytells.dev/)**
 
